@@ -20,10 +20,6 @@ echo "--------------------------------------------------------"
 
 printf "Failed logins for root, admin, and user liam: \n\n "
 
-
-#need to add if else because 2 variations of line
-#add date and time
-
 grep -i "failed password" "$1" | grep -wE "root|admin|liam" | awk '{ 
 	if ($9 == "invalid")
 		print $1, $2, $3, "by", $11, "from", $13;
