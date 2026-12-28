@@ -40,7 +40,7 @@ top_sources = sorted(
 for ip, count in top_sources:
     print(f"{count:>7} from {ip}")
 
-print("Information of all failed logins:")
+print("Information of all failed logins by root, admin, and liam:")
 for detail in failed_login_details:
     print(detail)
 
